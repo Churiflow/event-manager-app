@@ -1,0 +1,111 @@
+/* Login.module.css */
+
+.loginContainer {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: url('/anon-face.png') no-repeat center center;
+  background-size: cover;
+  opacity: 0.35; /* aumentado para que se vea más */
+  filter: brightness(0.8) contrast(1.3); /* más brillante y contraste */
+  mix-blend-mode: lighten; /* se mezcla con la lluvia de Matrix */
+  animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+  0% { clip-path: inset(0 0 0 0); transform: translate(0); }
+  20% { clip-path: inset(10% 0 85% 0); transform: translate(-5px, 5px); }
+  40% { clip-path: inset(85% 0 10% 0); transform: translate(5px, -5px); }
+  60% { clip-path: inset(0 0 85% 0); transform: translate(-5px, -5px); }
+  80% { clip-path: inset(85% 0 0 0); transform: translate(5px, 5px); }
+  100% { clip-path: inset(0 0 0 0); transform: translate(0); }
+}
+
+.matrixCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.loginForm {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 20px #0f0;
+  color: #0f0;
+  text-align: center;
+}
+
+.loginForm h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+}
+
+.loginForm label {
+  display: block;
+  margin-bottom: 0.3rem;
+  margin-top: 1rem;
+}
+
+.loginForm input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #0f0;
+  background: transparent;
+  color: #0f0;
+  font-size: 1rem;
+}
+
+.loginForm button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.7rem;
+  background: #0f0;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.loginForm button:hover {
+  background: #fff;
+  color: #0f0;
+  box-shadow: 0 0 15px #0f0;
+}
+
+.loginForm p {
+  margin-top: 1rem;
+  color: #f00;
+  font-weight: bold;
+}
+
+@media (max-width: 500px) {
+  .loginForm h2 {
+    font-size: 1.5rem;
+  }
+}

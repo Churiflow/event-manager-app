@@ -1,0 +1,49 @@
+# ===========================
+# ARCHIVOS GENERALES
+# ===========================
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+
+# ===========================
+# VARIABLES DE ENTORNO
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===========================
+# ARCHIVOS DE SISTEMA / EDITOR
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# COVERAGE Y TESTS
+# ===========================
+coverage/
+*.lcov
+
+# ===========================
+# FRONTEND (React)
+# ===========================
+frontend/node_modules/
+frontend/build/
+
+# ===========================
+# BACKEND (Node.js)
+# ===========================
+backend/node_modules/
+backend/dist/
+backend/coverage/

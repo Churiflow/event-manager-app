@@ -1,0 +1,222 @@
+/* ==============================
+   Fondo espacial y formulario
+   ============================== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  position: relative;
+  z-index: 1;
+
+  /* Fondo de espacio solo aquí */
+  background: radial-gradient(ellipse at bottom, #0d1b2a 0%, #000000 100%);
+  overflow-x: hidden;
+}
+
+.stars {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.stars::after {
+  content: '';
+  position: absolute;
+  top: -1000px;
+  width: 2000px;
+  height: 2000px;
+  background: transparent url("https://www.transparenttextures.com/patterns/stardust.png") repeat;
+  animation: moveStars 200s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes moveStars {
+  from { transform: translateY(0); }
+  to { transform: translateY(1000px); }
+}
+
+/* ==============================
+   Formulario
+   ============================== */
+.form {
+  position: relative;
+  z-index: 1;
+  background: rgba(20, 20, 35, 0.9);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.3);
+  width: 100%;
+  max-width: 500px;
+  color: #fff;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00c8ff;
+}
+
+.message {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #22c55e;
+}
+
+.inputGroup {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #b3e5fc;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  box-shadow: 0 0 10px #00c8ff;
+}
+
+textarea { resize: none; }
+
+.button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(90deg, #00c8ff, #005bea);
+  border: none;
+  border-radius: 0.5rem;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #005bea, #00c8ff);
+  transform: scale(1.05);
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+  .form { padding: 1.5rem; }
+  .title { font-size: 1.5rem; }
+  .button { font-size: 0.9rem; }
+}
+
+
+/* ==============================
+   Estilo del Formulario
+   ============================== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.form {
+  background: rgba(20, 20, 35, 0.9);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.3);
+  width: 100%;
+  max-width: 500px;
+  color: #fff;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00c8ff;
+}
+
+.inputGroup {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #b3e5fc;
+}
+
+.inputGroup input,
+.inputGroup textarea,
+.inputGroup select {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 1rem;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus,
+.inputGroup select:focus {
+  box-shadow: 0 0 10px #00c8ff;
+}
+
+textarea {
+  resize: none;
+}
+
+.button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(90deg, #00c8ff, #005bea);
+  border: none;
+  border-radius: 0.5rem;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #005bea, #00c8ff);
+  transform: scale(1.05);
+}
+
+/* ==============================
+   Responsividad
+   ============================== */
+@media (max-width: 600px) {
+  .form {
+    padding: 1.5rem;
+  }
+
+  .form h2 {
+    font-size: 1.5rem;
+  }
+
+  .button {
+    font-size: 0.9rem;
+  }
+}
